@@ -1,155 +1,125 @@
-# 👨🏽‍💻 Ange Préval JOHNSON
-
-<div align="center">
+ <div align="center">
 
 ```text
-┌──────────────────────────────────────────────────────────────┐
-│                                                              │
-│   █████╗ ███╗   ██╗ ██████╗ ███████╗                         │
-│  ██╔══██╗████╗  ██║██╔════╝ ██╔════╝                         │
-│  ███████║██╔██╗ ██║██║  ███╗█████╗                           │
-│  ██╔══██║██║╚██╗██║██║   ██║██╔══╝                           │
-│  ██║  ██║██║ ╚████║╚██████╔╝███████╗                         │
-│  ╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝ ╚══════╝                         │
-│                                                              │
-│       FULL-STACK WEB & MOBILE DEVELOPER · AI ENGINEER         │
-│                   🇧🇯 BENIN · GMT+1                            │
-│                                                              │
-└──────────────────────────────────────────────────────────────┘
+╭──────────────────────────────────────────────────────────────────────╮
+│                                                                      │
+│   ●  ●  ●                    ANGE@MATRIX                             │
+│                              ~/profil                                │
+│                                                                      │
+╰──────────────────────────────────────────────────────────────────────╯
 ```
 
-**Building useful digital products, from idea to production.**
+```text
+     █████╗ ███╗   ██╗ ██████╗ ███████╗
+    ██╔══██╗████╗  ██║██╔════╝ ██╔════╝
+    ███████║██╔██╗ ██║██║  ███╗█████╗
+    ██╔══██║██║╚██╗██║██║   ██║██╔══╝
+    ██║  ██║██║ ╚████║╚██████╔╝███████╗
+    ╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝ ╚══════╝
 
-[Portfolio](https://meport.dotroloo.com/) · [GitHub](https://github.com/angeo66)
+             A N G E   P R É V A L
+                  J O H N S O N
+```
 
 </div>
 
----
-
-## `$ whoami`
-
-```javascript
-const ange = {
-  name: "Ange Préval JOHNSON",
-  username: "angeo66",
-  location: "Benin 🇧🇯",
-  role: [
-    "Full-Stack Web Developer",
-    "Mobile Developer",
-    "AI Engineer"
-  ],
-
-  about: "I design and build web and mobile applications, "
-       + "from frontend interfaces to backend systems.",
-
-  interests: [
-    "Software Engineering",
-    "Artificial Intelligence",
-    "Mobile & Web Development",
-    "Digital Entrepreneurship"
-  ],
-
-  workingMode: ["Freelance", "Remote", "Collaborative"],
-  availability: "Open to new opportunities",
-
-  website: "https://meport.dotroloo.com/"
-};
-
-export default ange;
+```diff
++ ┌─ IDENTITÉ ────────────────────────────────────────────────
++ │
++ │  UTILISATEUR  : Ange Préval JOHNSON
++ │  PSEUDO       : angeo66
++ │  PAYS         : Bénin 🇧🇯
++ │  PROFESSION   : Développeur Full-Stack Web & Mobile
++ │  SPÉCIALITÉ   : Ingénierie en Intelligence Artificielle
++ │  PORTFOLIO    : https://meport.dotroloo.com/
++ │
++ └───────────────────────────────────────────────────────────
 ```
 
-## `$ cat /etc/stack`
+```ini
+[ À PROPOS ]
+Je suis passionné par le développement logiciel et la technologie.
+Je conçois des applications web et mobiles et transforme des
+idées en solutions numériques concrètes.
 
-### `01 — Frontend`
+Je m'intéresse particulièrement à l'intelligence artificielle,
+à l'architecture logicielle et à la sécurité des applications.
 
-`React` · `Next.js` · `JavaScript` · `TypeScript` · `Tailwind CSS`
 
-### `02 — Mobile & Desktop`
+[ ENVIRONNEMENT TECHNIQUE ]
 
-`React Native` · `Expo` · `Expo Router` · `Electron.js`
+FRONTEND
+JavaScript · React · Next.js · HTML · CSS · Tailwind CSS
 
-`SQLite` · `MMKV` · `Zustand` · `Redux`
+MOBILE
+React Native · Expo · Expo Router
 
-### `03 — Backend & APIs`
+BACKEND
+Node.js · Express.js · Python · PHP · REST API
 
-`Node.js` · `Express.js` · `Python` · `PHP` · `AdonisJS`
+BASES DE DONNÉES
+PostgreSQL · MySQL · MongoDB · Sequelize
 
-`REST APIs` · `WebSockets` · `Zod` · `Joi`
+OUTILS
+Git · GitHub · WordPress · Elementor · Photoshop
 
-### `04 — Databases`
 
-`PostgreSQL` · `MySQL` · `MongoDB` · `Sequelize`
+[ MES PROJETS ]
 
-### `05 — Artificial Intelligence`
+01. StudConnect
+    Plateforme de gestion scolaire et de génération
+    d'épreuves et d'exercices assistée par IA.
 
-`AI API Integration` · `OpenAI` · `Anthropic` · `Gemini` · `Mistral`
+02. Persora
+    Application de gestion des finances personnelles
+    et d'organisation quotidienne.
 
-`AI Assistants` · `Intelligent Workflows`
+03. EstateManager
+    Solution de gestion immobilière et locative.
 
-### `06 — Tools & Design`
+04. Autres réalisations
+    Découvrir mes autres projets sur mon portfolio.
 
-`Git` · `GitHub` · `WordPress` · `Elementor` · `Figma` · `Photoshop`
 
----
+[ DOMAINES D'INTÉRÊT ]
 
-## `$ ls -la ~/projects`
+- Développement logiciel
+- Intelligence artificielle
+- Applications web et mobiles
+- Architecture backend
+- Cybersécurité
+- Entrepreneuriat numérique
 
-| Project | Description | Category |
-|---|---|---|
-| [Persora](https://persora.app/) | Personal finance management and daily organization. | `MOBILE` |
-| [Lagenda](https://lagenda.app/) | Event discovery and ticket booking with QR codes. | `MOBILE` |
-| [Plapa Group](https://www.plapagroup.com/) | Digital real estate network and property services. | `MOBILE` |
-| [Dotroloo](https://dotroloo.com/) | Community platform for giving, exchanging and renting items. | `FULLSTACK` |
-| [DMStream](https://www.dmstream.africa/) | WebTV and WebRadio streaming platform. | `WEB` |
-| [LePremier](https://lepremier.net/) | Booking platform for accommodation, vehicles, tickets and meals. | `FULLSTACK` |
-| [EcoSuite](https://eco-suite.com/) | Business management software for inventory, invoicing and finance. | `WEB` |
 
-> More details and other work are available on my [portfolio](https://meport.dotroloo.com/).
-
----
-
-## `$ cat ./current_focus.txt`
-
-```text
-[+] Building scalable web and mobile applications
-[+] Developing full-stack products
-[+] Integrating AI services into real-world applications
-[+] Improving application performance and security
-[+] Exploring software architecture and automation
+[ OBJECTIF ]
+Concevoir des solutions numériques utiles, performantes
+et accessibles, tout en apprenant et en progressant
+continuellement.
 ```
 
-## `$ cat ./philosophy.txt`
-
-```text
-I believe technology is most valuable when it solves
-real problems and makes people's lives easier.
-
-I enjoy turning ideas into useful products,
-learning new technologies and continuously improving
-the way I build software.
+```diff
++ ┌─ CONNEXION ───────────────────────────────────────────────
++ │
++ │  PORTFOLIO : https://meport.dotroloo.com/
++ │  GITHUB    : https://github.com/angeo66
++ │
++ └───────────────────────────────────────────────────────────
 ```
-
----
-
-## `$ ./connect.sh`
-
-**Have a project, an idea or an opportunity? Let's connect.**
-
-- 🌐 Portfolio: https://meport.dotroloo.com/
-- 💻 GitHub: https://github.com/angeo66
-- 🤝 Available for freelance projects and remote collaborations.
-
----
 
 <div align="center">
 
-```bash
-angeo@ubuntu:~$ echo "Thanks for visiting my profile!"
-Thanks for visiting my profile!
-
-angeo@ubuntu:~$ _
+```text
+╭──────────────────────────────────────────────────────────────╮
+│                                                              │
+│   ange@matrix:~$ echo "Merci pour votre visite !"             │
+│                                                              │
+│   Merci pour votre visite !                                  │
+│                                                              │
+│   ange@matrix:~$ _                                           │
+│                                                              │
+╰──────────────────────────────────────────────────────────────╯
 ```
 
-**Building ideas into reality.**
+**CONCEVOIR · DÉVELOPPER · INNOVER**
 
 </div>
