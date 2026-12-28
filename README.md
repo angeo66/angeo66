@@ -1,125 +1,134 @@
- <div align="center">
+<div align="center">
 
-```text
-╭──────────────────────────────────────────────────────────────────────╮
-│                                                                      │
-│   ●  ●  ●                    ANGE@MATRIX                             │
-│                              ~/profil                                │
-│                                                                      │
-╰──────────────────────────────────────────────────────────────────────╯
-```
+<img src="./assets/matrix-header.svg" width="100%" alt="Terminal Matrix : Ange Préval JOHNSON, développeur Full-Stack Web et Mobile, Bénin" />
 
-```text
-     █████╗ ███╗   ██╗ ██████╗ ███████╗
-    ██╔══██╗████╗  ██║██╔════╝ ██╔════╝
-    ███████║██╔██╗ ██║██║  ███╗█████╗
-    ██╔══██║██║╚██╗██║██║   ██║██╔══╝
-    ██║  ██║██║ ╚████║╚██████╔╝███████╗
-    ╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝ ╚══════╝
+<br/>
 
-             A N G E   P R É V A L
-                  J O H N S O N
-```
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0D0208?style=for-the-badge&logo=gnometerminal&logoColor=00FF41&labelColor=0D0208)](https://meport.dotroloo.com/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0D0208?style=for-the-badge&logoColor=00FF41&labelColor=0D0208)](https://www.linkedin.com/in/ange-pr%C3%A9val-johnson-829727211)
+[![GitLab](https://img.shields.io/badge/GITLAB-0D0208?style=for-the-badge&logo=gitlab&logoColor=00FF41&labelColor=0D0208)](https://gitlab.com/Ange33)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-0D0208?style=for-the-badge&logo=instagram&logoColor=00FF41&labelColor=0D0208)](https://www.instagram.com/ange_preval)
+[![Threads](https://img.shields.io/badge/THREADS-0D0208?style=for-the-badge&logo=threads&logoColor=00FF41&labelColor=0D0208)](https://www.threads.com/@ange_preval)
 
 </div>
 
+### `ange@matrix:~$ whoami`
+
 ```diff
-+ ┌─ IDENTITÉ ────────────────────────────────────────────────
++ ┌─ IDENTITÉ ───────────────────────────────────────────────
 + │
 + │  UTILISATEUR  : Ange Préval JOHNSON
 + │  PSEUDO       : angeo66
-+ │  PAYS         : Bénin 🇧🇯
-+ │  PROFESSION   : Développeur Full-Stack Web & Mobile
++ │  RÔLE         : Développeur Full-Stack Web & Mobile
 + │  SPÉCIALITÉ   : Ingénierie en Intelligence Artificielle
-+ │  PORTFOLIO    : https://meport.dotroloo.com/
++ │  BASE         : Abomey-Calavi / Cotonou, Bénin 🇧🇯
++ │  CIBLES       : iOS · Android · Web · Desktop
++ │  STATUT       : [ONLINE] Freelance, ouvert au remote
 + │
-+ └───────────────────────────────────────────────────────────
++ └──────────────────────────────────────────────────────────
 ```
 
-```ini
-[ À PROPOS ]
-Je suis passionné par le développement logiciel et la technologie.
-Je conçois des applications web et mobiles et transforme des
-idées en solutions numériques concrètes.
-
-Je m'intéresse particulièrement à l'intelligence artificielle,
-à l'architecture logicielle et à la sécurité des applications.
-
-
-[ ENVIRONNEMENT TECHNIQUE ]
-
-FRONTEND
-JavaScript · React · Next.js · HTML · CSS · Tailwind CSS
-
-MOBILE
-React Native · Expo · Expo Router
-
-BACKEND
-Node.js · Express.js · Python · PHP · REST API
-
-BASES DE DONNÉES
-PostgreSQL · MySQL · MongoDB · Sequelize
-
-OUTILS
-Git · GitHub · WordPress · Elementor · Photoshop
-
-
-[ MES PROJETS ]
-
-01. StudConnect
-    Plateforme de gestion scolaire et de génération
-    d'épreuves et d'exercices assistée par IA.
-
-02. Persora
-    Application de gestion des finances personnelles
-    et d'organisation quotidienne.
-
-03. EstateManager
-    Solution de gestion immobilière et locative.
-
-04. Autres réalisations
-    Découvrir mes autres projets sur mon portfolio.
-
-
-[ DOMAINES D'INTÉRÊT ]
-
-- Développement logiciel
-- Intelligence artificielle
-- Applications web et mobiles
-- Architecture backend
-- Cybersécurité
-- Entrepreneuriat numérique
-
-
-[ OBJECTIF ]
-Concevoir des solutions numériques utiles, performantes
-et accessibles, tout en apprenant et en progressant
-continuellement.
-```
+### `ange@matrix:~$ cat a_propos.txt`
 
 ```diff
-+ ┌─ CONNEXION ───────────────────────────────────────────────
++ > Je conçois des applications web, mobiles et desktop,
++ > du premier commit à la mise en ligne sur les stores.
++ >
++ > J'intègre des API d'IA et des paiements Mobile Money
++ > dans des produits pensés pour de vrais utilisateurs.
+```
+
+### `ange@matrix:~$ ls -R ./competences`
+
+```diff
++ ./mobile_desktop
++ ├── React Native · Expo (EAS, Router, Prebuild)
++ ├── Electron.js
++ ├── Offline-first : SQLite · MMKV
++ ├── État : Zustand · Redux
++ ├── Notifications push · Deep linking
++ └── Déploiement App Store & Google Play
+
++ ./frontend
++ ├── Next.js (App Router) · React
++ ├── TypeScript · JavaScript (ES6+) · HTML · CSS
++ └── Tailwind CSS · Responsive · Animations
+
++ ./backend
++ ├── Node.js · Express · AdonisJS · Python · PHP
++ ├── API REST · WebSockets · Zod · Joi
++ └── Mobile Money : MTN · Moov · Wave
+
++ ./bases_de_donnees
++ ├── PostgreSQL · MySQL · MongoDB
++ └── Sequelize · Lucid ORM
+
++ ./intelligence_artificielle
++ ├── API : OpenAI · Anthropic · Gemini · Mistral
++ └── Assistants & workflows IA
+
++ ./outils_design
++ ├── Git · GitHub CI/CD · TDD avec Vitest
++ ├── Figma · Photoshop · UI/UX
++ └── WordPress · Elementor · SEO
+```
+
+### `ange@matrix:~$ ./projets --list`
+
+| `PID` | `PROJET` | `DESCRIPTION` | `TYPE` | `DATE` |
+|:---:|:---|:---|:---:|:---:|
+| `01` | **Persora** | Finances personnelles et productivité | `mobile` | `08/2026` |
+| `02` | **[Lagenda](https://lagenda.bj)** | Événements et billetterie à QR codes sécurisés | `mobile` | `03/2026` |
+| `03` | **[Plapa Group](https://plapagroup.com)** | Réseau immobilier ouest-africain : annonces vérifiées, visites virtuelles | `mobile` | `03/2026` |
+| `04` | **[Dotroloo](https://dotroloo.com)** | Don, troc et location, en tant que chef de projet et lead developer | `fullstack` | `02/2026` |
+| `05` | **[DMStream](https://dmstream.africa)** | Plateforme de WebTV et WebRadio | `web` | `01/2026` |
+| `06` | **[LePremier](https://lepremier.net)** | Super-app : logements, véhicules, repas, billets | `fullstack` | `12/2024` |
+| `07` | **[EcoSuite](https://eco-suite.com)** | ERP SaaS pour PME : stock, facturation, comptes | `web` | `09/2024` |
+| `08` | **StudConnect** | Gestion scolaire et génération d'épreuves par IA | `IA` | `—` |
+| `09` | **EstateManager** | Gestion immobilière et locative | `web` | `—` |
+
+### `ange@matrix:~$ git log --experience`
+
+```diff
++ * 2025.09 → présent   Freelance & entrepreneur
++ │                     Web & mobile, startups et PME, remote
 + │
-+ │  PORTFOLIO : https://meport.dotroloo.com/
-+ │  GITHUB    : https://github.com/angeo66
++ * 2026.01 → 2026.04   Innovtechlabs
++ │                     Développeur mobile fullstack
 + │
-+ └───────────────────────────────────────────────────────────
++ * 2024.06 → 2025.09   NBHSYSTEM SARL
++ │                     Développeur fullstack web & mobile
++ │
++ * 2023.07 → 2024.05   AMAS IMMO ET SERVICES
++ │                     Responsable technique & maintenance
++ │
++ * 2023.03 → 2023.05   Web Diffusion
++ │                     Stage développeur web & mobile
++ │
++ * 2022.07 → 2022.10   Concepts Training & Consultancy
++ │                     Stage développeur UI/UX
++ │
++ * 2020    → 2021      Web Diffusion
++                       Stage développeur junior
+```
+
+### `ange@matrix:~$ sudo cat /root/distinctions.log`
+
+```diff
++ [ACCESS GRANTED]
++
++ [2026]  Certificat d'excellence, STIC'26 (Ouagadougou)
++         TOP 60 sur plus de 600 projets
++         Projet : EduConnect / Exam Generator
++
++ [2023]  Licence professionnelle SIL, ESCAE-BÉNIN
++         Systèmes d'Information et Logiciels
++
++ [2020]  Baccalauréat scientifique, série D
 ```
 
 <div align="center">
 
-```text
-╭──────────────────────────────────────────────────────────────╮
-│                                                              │
-│   ange@matrix:~$ echo "Merci pour votre visite !"             │
-│                                                              │
-│   Merci pour votre visite !                                  │
-│                                                              │
-│   ange@matrix:~$ _                                           │
-│                                                              │
-╰──────────────────────────────────────────────────────────────╯
-```
-
-**CONCEVOIR · DÉVELOPPER · INNOVER**
+<img src="./assets/matrix-footer.svg" width="100%" alt="ange@matrix : Merci pour votre visite ! Concevoir, développer, innover" />
 
 </div>
