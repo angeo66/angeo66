@@ -94,48 +94,7 @@
 | `05` | **[DMStream](https://dmstream.africa)** | Plateforme de WebTV et WebRadio | `web` | `01/2026` |
 | `06` | **[LePremier](https://lepremier.net)** | Super-app : logements, véhicules, repas, billets | `fullstack` | `12/2024` |
 | `07` | **[EcoSuite](https://eco-suite.com)** | ERP SaaS pour PME : stock, facturation, comptes | `web` | `09/2024` |
-| `08` | **StudConnect** | Gestion scolaire et génération d'épreuves par IA | `IA` | `—` |
-| `09` | **EstateManager** | Gestion immobilière et locative | `—` | `—` |
 
-### `ange@matrix:~$ git log --experience`
-
-```diff
-+ * 2025.09 → présent   Freelance & entrepreneur
-+ │                     Web & mobile, startups et PME, remote
-+ │
-+ * 2026.01 → 2026.04   Innovtechlabs
-+ │                     Développeur mobile fullstack
-+ │
-+ * 2024.06 → 2025.09   NBHSYSTEM SARL
-+ │                     Développeur fullstack web & mobile
-+ │
-+ * 2023.07 → 2024.05   AMAS IMMO ET SERVICES
-+ │                     Responsable technique & maintenance
-+ │
-+ * 2023.03 → 2023.05   Web Diffusion
-+ │                     Stage développeur web & mobile
-+ │
-+ * 2022.07 → 2022.10   Concepts Training & Consultancy
-+ │                     Stage développeur UI/UX
-+ │
-+ * 2020    → 2021      Web Diffusion
-+                       Stage développeur junior
-```
-
-### `ange@matrix:~$ sudo cat /root/distinctions.log`
-
-```diff
-+ [ACCESS GRANTED]
-+
-+ [2026]  Certificat d'excellence, STIC'26 (Ouagadougou)
-+         TOP 60 sur plus de 600 projets
-+         Projet : EduConnect / Exam Generator
-+
-+ [2023]  Licence professionnelle SIL, ESCAE-BÉNIN
-+         Systèmes d'Information et Logiciels
-+
-+ [2020]  Baccalauréat scientifique, série D
-```
 
 <div align="center">
 
