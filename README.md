@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/matrix-header.svg" width="100%" alt="Terminal Matrix : Ange Préval JOHNSON, développeur Full-Stack Web et Mobile, Bénin" />
+<img src="./matrix-header.svg" width="100%" alt="Terminal Matrix : Ange Préval JOHNSON, développeur Full-Stack Web et Mobile, Bénin" />
 
 <br/>
 
@@ -85,7 +85,7 @@
 | `06` | **[LePremier](https://lepremier.net)** | Super-app : logements, véhicules, repas, billets | `fullstack` | `12/2024` |
 | `07` | **[EcoSuite](https://eco-suite.com)** | ERP SaaS pour PME : stock, facturation, comptes | `web` | `09/2024` |
 | `08` | **StudConnect** | Gestion scolaire et génération d'épreuves par IA | `IA` | `—` |
-| `09` | **EstateManager** | Gestion immobilière et locative | `web` | `—` |
+| `09` | **EstateManager** | Gestion immobilière et locative | `—` | `—` |
 
 ### `ange@matrix:~$ git log --experience`
 
@@ -129,6 +129,6 @@
 
 <div align="center">
 
-<img src="./assets/matrix-footer.svg" width="100%" alt="ange@matrix : Merci pour votre visite ! Concevoir, développer, innover" />
+<img src="./matrix-footer.svg" width="100%" alt="ange@matrix : Merci pour votre visite ! Concevoir, développer, innover" />
 
 </div>
