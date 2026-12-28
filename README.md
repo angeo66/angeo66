@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./matrix-header.svg" width="100%" alt="Terminal Matrix : Ange Préval JOHNSON, développeur Full-Stack Web et Mobile, AI Engineering, Bénin" />
+<img src="./matrix-header2.svg" width="100%" alt="Terminal Matrix : Ange Préval JOHNSON, développeur Full-Stack Web et Mobile, AI Engineering, Bénin" />
 
 <br/>
 
