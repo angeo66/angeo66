@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./matrix-header.svg" width="100%" alt="Terminal Matrix : Ange Préval JOHNSON, développeur Full-Stack Web et Mobile, Bénin" />
+<img src="./matrix-header.svg" width="100%" alt="Terminal Matrix : Ange Préval JOHNSON, développeur Full-Stack Web et Mobile, AI Engineering, Bénin" />
 
 <br/>
 
@@ -20,7 +20,7 @@
 + │  UTILISATEUR  : Ange Préval JOHNSON
 + │  PSEUDO       : angeo66
 + │  RÔLE         : Développeur Full-Stack Web & Mobile
-+ │  SPÉCIALITÉ   : Ingénierie en Intelligence Artificielle
++ │  SPÉCIALITÉ   : AI Engineering (Intelligence Artificielle)
 + │  BASE         : Abomey-Calavi / Cotonou, Bénin 🇧🇯
 + │  CIBLES       : iOS · Android · Web · Desktop
 + │  STATUT       : [ONLINE] Freelance, ouvert au remote
@@ -34,13 +34,32 @@
 + > Je conçois des applications web, mobiles et desktop,
 + > du premier commit à la mise en ligne sur les stores.
 + >
-+ > J'intègre des API d'IA et des paiements Mobile Money
-+ > dans des produits pensés pour de vrais utilisateurs.
++ > Ma spécialité : l'AI Engineering. J'intègre des modèles
++ > d'IA, des assistants et des workflows dans des produits
++ > pensés pour de vrais utilisateurs.
++ >
++ > Côté serveur : Node.js, AdonisJS, NestJS et Docker.
 ```
 
 ### `ange@matrix:~$ ls -R ./competences`
 
 ```diff
++ ./ia_engineering   ★ SPÉCIALITÉ
++ ├── Ingénierie en Intelligence Artificielle
++ ├── API : OpenAI · Anthropic · Gemini · Mistral
++ ├── Assistants IA & workflows automatisés
++ └── Intégration de l'IA dans les apps web & mobiles
+
++ ./backend
++ ├── Node.js · AdonisJS · NestJS · Express
++ ├── Python · PHP
++ ├── API REST · WebSockets · Zod · Joi
++ └── Mobile Money : MTN · Moov · Wave
+
++ ./devops
++ ├── Docker : conteneurisation des applications
++ └── Git · GitHub CI/CD
+
 + ./mobile_desktop
 + ├── React Native · Expo (EAS, Router, Prebuild)
 + ├── Electron.js
@@ -54,21 +73,12 @@
 + ├── TypeScript · JavaScript (ES6+) · HTML · CSS
 + └── Tailwind CSS · Responsive · Animations
 
-+ ./backend
-+ ├── Node.js · Express · AdonisJS · Python · PHP
-+ ├── API REST · WebSockets · Zod · Joi
-+ └── Mobile Money : MTN · Moov · Wave
-
 + ./bases_de_donnees
 + ├── PostgreSQL · MySQL · MongoDB
 + └── Sequelize · Lucid ORM
 
-+ ./intelligence_artificielle
-+ ├── API : OpenAI · Anthropic · Gemini · Mistral
-+ └── Assistants & workflows IA
-
 + ./outils_design
-+ ├── Git · GitHub CI/CD · TDD avec Vitest
++ ├── TDD avec Vitest
 + ├── Figma · Photoshop · UI/UX
 + └── WordPress · Elementor · SEO
 ```
