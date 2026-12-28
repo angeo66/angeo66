@@ -21,8 +21,7 @@
 + │  PSEUDO       : angeo66
 + │  RÔLE         : Développeur Full-Stack Web & Mobile
 + │  SPÉCIALITÉ   : AI Engineering (Intelligence Artificielle)
-+ │  BASE         : Abomey-Calavi / Cotonou, Bénin 🇧🇯
-+ │  CIBLES       : iOS · Android · Web · Desktop
++ │  BASE         : Cotonou, Bénin 🇧🇯
 + │  STATUT       : [ONLINE] Freelance, ouvert au remote
 + │
 + └──────────────────────────────────────────────────────────
